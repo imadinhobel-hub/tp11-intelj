@@ -1,0 +1,41 @@
+# ===== Backend (Gradle / Java) =====
+backend/.gradle/
+backend/build/
+backend/out/
+
+# Le JAR est généré, pas versionné
+backend/*.jar
+
+# Le wrapper JAR est un binaire — controversé, mais exclure est la pratique moderne
+# Décommenter si tu veux l'inclure pour build offline :
+# !backend/gradle/wrapper/gradle-wrapper.jar
+backend/gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ===== Frontend (Node / Vue) =====
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== Variables d'environnement =====
+.env
+.env.local
+.env.*.local
